@@ -4,7 +4,7 @@
 // @version      1.0.2
 // @description  强制B站搜索结果仅显示与关键词相关的视频
 // @author       NEPHERAovo & Antigravity
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @match        *://search.bilibili.com/*
 // @icon         https://www.bilibili.com/favicon.ico
 // @downloadURL  https://raw.githubusercontent.com/NEPHERAovo/bilibili-search-fix/main/bilibili-search-fix.user.js
